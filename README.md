@@ -20,7 +20,15 @@ Cursor und Claude Code gehören zu meinem Alltag. Generierten Code prüfe ich se
 | **MABS** · Maison Atelier Bureau Studio | Website für ein Creative Studio als interaktiver Windows-XP-Desktop. | [Portfolio](https://studio-odiri.com) |
 | **Frau im Wandel** | Konzept und Design einer Online-Präsenz für eine Expertin für Frauengesundheit und Wechseljahreberatung. | [Portfolio](https://studio-odiri.com) |
 
-Kundenprojekte liegen in privaten Repos. Code zeige ich gern im Gespräch.
+### 📁 Weitere Projekte (Case Studies)
+
+Laufende Kundenprojekte, Code bleibt privat — hier zeige ich Aufgabe und Umsetzung:
+
+| Projekt | Was | Links |
+|---|---|---|
+| **Cabaret Cravache** | Website & CMS (Next.js, Payload) für ein Berliner Cabaret-Label | [Case Study](https://github.com/barksvault/cabaret-cravache-case-study) · [Live](https://cabaretcravache.com) |
+| **JVM Shop Lines** | Eigene JS-Rendering-Engine für einen Shopify-Shop | [Case Study](https://github.com/barksvault/jvm-shop-case-study) |
+| **MABS Workshop-System** | Live-Tool für geführte Branding-Workshops mit Kunden | [Case Study](https://github.com/barksvault/workshop-system-case-study) |
 
 ### 📫 Kontakt
 
