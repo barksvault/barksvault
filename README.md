@@ -53,7 +53,7 @@ Die Case Studies laufen für Kunden, der Code bleibt privat. Hier zeige ich Aufg
 
 ## Stack
 
-| | |
+| Bereich | Technologien |
 |---|---|
 | Frontend | `TypeScript` `React` `Next.js` `Vite` `Tailwind CSS` |
 | Backend und Daten | `Supabase` `Postgres` `Payload CMS` `Shopify` `Stripe` `REST APIs` |
